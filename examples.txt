@@ -13,7 +13,7 @@ Welcome to My Salon, how can I help you?
 
 I could not find that service. What would you like today?
 1) cut
-2) color
+2) color6
 3) perm
 4) style
 5) trim
